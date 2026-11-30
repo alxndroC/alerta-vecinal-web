@@ -2,7 +2,7 @@
 
 Aplicación web para reportar y dar seguimiento a incidencias de servicios públicos urbanos (agua, electricidad, gas, aseo, alumbrado y vialidad) en el **estado Zulia, Venezuela**.
 
-🔗 Demo: [PEGA AQUÍ LA URL DE VERCEL]
+🔗 Demo: [https://alerta-vecinal-web.vercel.app/]
 
 ![Captura del mapa](docs/mapa.png)
 
